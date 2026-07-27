@@ -1,0 +1,122 @@
+section {
+    position: relative;
+    overflow: hidden;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 70px;
+}
+
+.section-title span {
+    display: inline-block;
+    color: #2563eb;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.section-title h2 {
+    font-size: 46px;
+    color: #1e293b;
+    margin-bottom: 18px;
+}
+
+.section-title p {
+    max-width: 720px;
+    margin: auto;
+    color: #64748b;
+    line-height: 1.8;
+}
+
+* {
+    transition: .3s;
+}
+
+button {
+    transition: .35s;
+}
+
+button:hover {
+    transform: translateY(-3px);
+}
+
+.feature-card,
+.service-card,
+.stat-card,
+.testimonial-card,
+.reason-card {
+    transition: .35s;
+}
+
+.feature-card:hover,
+.service-card:hover,
+.stat-card:hover,
+.testimonial-card:hover,
+.reason-card:hover {
+    transform: translateY(-10px);
+}
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #eef2ff;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #2563eb;
+    border-radius: 30px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #1d4ed8;
+}
+
+::selection {
+    background: #2563eb;
+    color: #fff;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero,
+.features,
+.why,
+.services,
+.testimonials,
+.cta {
+    animation: fadeUp .8s ease;
+}
+
+@media(max-width:992px) {
+    .section-title h2 {
+        font-size: 38px;
+    }
+}
+
+@media(max-width:768px) {
+    .section-title {
+        margin-bottom: 50px;
+    }
+
+    .section-title h2 {
+        font-size: 30px;
+    }
+
+    .section-title p {
+        font-size: 15px;
+    }
+}
